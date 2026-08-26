@@ -1,0 +1,16 @@
+### List
+GET http://localhost:8085/api/policies
+### Create
+POST http://localhost:8085/api/policies
+Content-Type: application/json
+
+{"customerName":"Sam Lee","productType":"HOME","coverage":350000,"premium":1325}
+### Update
+PUT http://localhost:8085/api/policies/1
+Content-Type: application/json
+
+{"customerName":"Ava Carter","productType":"AUTO","coverage":120000,"premium":900}
+### Delete
+DELETE http://localhost:8085/api/policies/2
+### RestClient demo
+GET http://localhost:8085/api/client-demo

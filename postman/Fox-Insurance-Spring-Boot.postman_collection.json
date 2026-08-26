@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "Fox Insurance Spring Boot 3 Demos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01 Products",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8081/api/products"
+      }
+    },
+    {
+      "name": "02 JDBC Policies",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8082/api/policies"
+      }
+    },
+    {
+      "name": "03 JPA AUTO",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8083/api/policies?type=AUTO"
+      }
+    },
+    {
+      "name": "05 REST Policies",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8085/api/policies"
+      }
+    },
+    {
+      "name": "06 Public Products",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8086/public/products"
+      }
+    },
+    {
+      "name": "06 Agent Me",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "agent",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "agent123",
+              "type": "string"
+            }
+          ]
+        },
+        "url": "http://localhost:8086/api/me"
+      }
+    },
+    {
+      "name": "07 Mint JWT",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8087/token?subject=alex&scope=policy.read"
+      }
+    },
+    {
+      "name": "08 Final Policies",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "agent",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "agent123",
+              "type": "string"
+            }
+          ]
+        },
+        "url": "http://localhost:8080/api/policies"
+      }
+    }
+  ]
+}

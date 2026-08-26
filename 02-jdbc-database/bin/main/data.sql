@@ -1,0 +1,1 @@
+INSERT INTO policy(customer_name,product_type,premium) VALUES ('Ava Carter','AUTO',840.00),('Noah Patel','HOME',1190.00),('Mia Chen','TRAVEL',210.00),('Liam Garcia','HEALTH',1750.00);
